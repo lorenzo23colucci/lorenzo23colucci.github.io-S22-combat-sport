@@ -193,3 +193,58 @@ body {
   position: absolute;
   left: 0;
 }
+/* Sfondo alternato per staccare le sezioni */
+.section-alt {
+  background-color: #13161c;
+  border-top: 1px solid #1f242d;
+  border-bottom: 1px solid #1f242d;
+}
+
+/* Contenitore tabella responsive */
+.table-wrapper {
+  overflow-x: auto;
+  border-radius: 10px;
+  border: 1px solid #242934;
+  background-color: #0f1115;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  min-width: 650px;
+}
+
+thead {
+  background-color: #1c212b;
+}
+
+th {
+  padding: 16px 20px;
+  color: #ffffff;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 2px solid #e11d48;
+}
+
+td {
+  padding: 16px 20px;
+  color: #d1d5db;
+  font-size: 0.95rem;
+  border-bottom: 1px solid #1f242d;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+tbody tr:hover {
+  background-color: #161a22;
+}
+
+.time-col {
+  color: #e11d48;
+  font-weight: 700;
+  white-space: nowrap;
+}
