@@ -23,15 +23,24 @@ body {
 }
 
 .logo a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
   color: #ffffff;
   text-decoration: none;
-  font-size: 1.4rem;
+  font-size: 1.3rem;
   font-weight: 800;
   letter-spacing: 1px;
 }
 
-.logo span {
-  color: #e11d48; /* Rosso cremisi */
+.logo-img {
+  height: 42px;
+  width: auto;
+  border-radius: 4px;
+}
+
+.logo strong {
+  color: #e11d48;
 }
 
 .navbar ul {
@@ -61,11 +70,13 @@ body {
 
 
 .hero {
-  min-height: 80vh;
+  min-height: 85vh;
   display: flex;
   align-items: center;
   padding: 0 8%;
-  background: linear-gradient(135deg, #090a0d 0%, #181c24 100%);
+  background: 
+    linear-gradient(to right, rgba(9, 10, 13, 0.90) 35%, rgba(9, 10, 13, 0.50) 100%),
+    url("imgs/sfondo.jpg") center/cover no-repeat;
 }
 
 .hero-content {
@@ -149,7 +160,36 @@ body {
   transform: translateY(-6px);
   border-color: #e11d48;
 }
+/* Sfondi interi delle card con velina ottimizzata per la leggibilità */
+.card-muaythai {
+  background: 
+    linear-gradient(to bottom, rgba(9, 10, 13, 0.65), rgba(9, 10, 13, 0.88)),
+    url("imgs/muaythai.jpg") center/cover no-repeat;
+}
 
+.card-boxe {
+  background: 
+    linear-gradient(to bottom, rgba(9, 10, 13, 0.65), rgba(9, 10, 13, 0.88)),
+    url("imgs/boxe.jpg") center/cover no-repeat;
+}
+
+.card-bjj {
+  background: 
+    linear-gradient(to bottom, rgba(9, 10, 13, 0.65), rgba(9, 10, 13, 0.88)),
+    url("imgs/bjj.jpg") center/cover no-repeat;
+}
+
+/* Testo bianco ad alto contrasto sulle card */
+.card h3 {
+  color: #ffffff;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.9);
+}
+
+.card p,
+.card-details li {
+  color: #f3f4f6;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.95);
+}
 .card-tag {
   display: inline-block;
   color: #e11d48;
@@ -162,12 +202,10 @@ body {
 
 .card h3 {
   font-size: 1.5rem;
-  color: #ffffff;
   margin-bottom: 14px;
 }
 
 .card p {
-  color: #d1d5db;
   font-size: 0.95rem;
   margin-bottom: 20px;
 }
@@ -179,7 +217,6 @@ body {
 }
 
 .card-details li {
-  color: #9ca3af;
   font-size: 0.9rem;
   margin-bottom: 8px;
   padding-left: 16px;
