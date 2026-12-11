@@ -135,6 +135,74 @@
         </table>
       </div>
     </section>
+    <!-- Sezione Contatti & Prenotazione -->
+    <section id="contatti" class="section">
+      <div class="section-header">
+        <h2>Prenota la Tua Lezione di Prova</h2>
+        <p>Vieni a trovarci in palestra a San Benedetto del Tronto oppure prenota subito online la tua prima sessione gratuita.</p>
+      </div>
+
+      <div class="contact-grid">
+       <!-- Colonna Sinistra: Info e Mappa -->
+        <div class="contact-info">
+          <h3>Dove Siamo</h3>
+          <p class="contact-detail"><strong>Indirizzo:</strong> Via Sicilia 22, 63074 San Benedetto del Tronto (AP)</p>
+          <p class="contact-detail"><strong>Orari Segreteria:</strong> Lun – Ven, 16:30 – 21:30</p>
+          <p class="contact-detail"><strong>Telefono / WhatsApp:</strong> +39 333 000 0000</p>
+
+          <div class="map-container">
+            <iframe
+              title="Mappa S22 Combat Gym - Via Sicilia 22, San Benedetto del Tronto"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=13.8885%2C42.9055%2C13.8975%2C42.9115&layer=mapnik&marker=42.9085%2C13.8930"
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+
+        <!-- Colonna Destra: Form Interattivo JS -->
+        <div class="contact-form-box">
+          <h3>Richiedi una Prova Gratuita</h3>
+          <form id="trial-form" novalidate>
+            <div class="form-group">
+              <label for="nome">Nome e Cognome *</label>
+              <input type="text" id="nome" name="nome" placeholder="Es. Marco Rossi" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email o Numero WhatsApp *</label>
+              <input type="text" id="email" name="email" placeholder="Es. marco@email.it oppure 3331234567" required>
+            </div>
+
+            <div class="form-group">
+              <label for="disciplina">Disciplina di Interesse *</label>
+              <select id="disciplina" name="disciplina" required>
+                <option value="">-- Seleziona un corso --</option>
+                <option value="Muay Thai">Muay Thai</option>
+                <option value="Boxe">Boxe</option>
+                <option value="Brazilian Jiu Jitsu">Brazilian Jiu Jitsu / Grappling</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="livello">Esperienza Precedente</label>
+              <select id="livello" name="livello">
+                <option value="Principiante (prima esperienza)">Principiante (prima esperienza)</option>
+                <option value="Intermedio">Intermedio</option>
+                <option value="Agonista">Agonista</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn-submit">Prenota Ora</button>
+          </form>
+
+          <!-- Box di risposta dinamica generato da JavaScript -->
+          <div id="form-feedback" class="form-feedback" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
   </main>
+  <script src="script.js"></script>
+</body>
+</html>
 </body>
 </html>
