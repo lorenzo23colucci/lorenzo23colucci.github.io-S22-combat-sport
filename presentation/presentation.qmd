@@ -1,0 +1,44 @@
+---
+title: "S22 Combat Gym"
+subtitle: "Progetto di Web Communication – Restyling e Presenza Digitale"
+author: "Lorenzo Colucci"
+date: "2026-12-17"
+format:
+  revealjs:
+    theme: night
+    transition: slide
+    slide-number: true
+    controls: true
+---
+
+## 1. L'Idea e il Contesto
+
+* **Committente:** *S22 Combat Gym*, palestra di sport da combattimento a San Benedetto del Tronto (AP) – Via Sicilia 22.
+* **Obiettivo:** Creare una presenza web moderna, chiara e mobile-first per convertire i visitatori in prenotazioni di lezioni di prova.
+* **Target:** Principianti assoluti, amatori e atleti agonisti interessati a Muay Thai, Boxe e Brazilian Jiu Jitsu (No-Gi).
+
+## 2. Architettura e Tecnologie
+
+* **HTML5 Semantico:** Struttura accessibile (`header`, `main`, `section`, `article`, `footer`) con gerarchia dei titoli ottimizzata per la SEO locale.
+* **CSS3 Responsive:**
+  * Palette *Dark & Crimson* (`#090a0d`, `#161920`, `#e11d48`) coerente con l'identità visiva del brand.
+  * Layout fluido realizzato con **Flexbox** (navbar, banner, footer) e **CSS Grid** (card discipline, griglia contatti) e media query mobile (`@media`).
+* **JavaScript (Vanilla JS):**
+  * Espansione interattiva delle card delle discipline al clic per consultare descrizione tecnica e orari settimanali.
+  * Validazione lato client del form di prenotazione con feedback dinamico nel DOM.
+
+## 3. Strategia Digitale e Social
+
+* **Lead Generation Locale:** Integrazione della mappa interattiva (OpenStreetMap su Via Sicilia 22) abbinata al form rapido per la lezione di prova gratuita.
+* **Ecosistema Social:** Collegamenti diretti nel footer verso **Instagram** e **Facebook** per la pubblicazione di reel degli allenamenti, aggiornamenti sui match degli agonisti e comunicazioni rapide.
+
+## 4. Lessons Learnt (Sviluppo)
+
+* **Gestione della cascata CSS e Responsive Design:** Ottimizzazione del contrasto tipografico sugli sfondi fotografici tramite `linear-gradient` e adattamento della navbar su schermi smartphone tramite media query dedicate.
+* **Workflow Git & GitHub:** Versionamento incrementale tramite commit atomici e deploy continuo su GitHub Pages.
+* **Validazione e Pulizia:** Organizzazione modulare dei file (`index.html`, `s22style.css`, `script.js`, cartella `imgs/`) e verifica su dispositivi reali.
+
+## 5. Credits & AI Fair Use Declaration
+
+* **Risorse esterne:** OpenStreetMap (embed mappa), materiale fotografico fornito dalla palestra S22.
+* **Dichiarazione sull'uso dell'AI:** In conformità con le linee guida del corso, si dichiara che l'assistente AI **Google Gemini** è stato utilizzato esclusivamente come supporto per lo sviluppo e il debugging della logica **JavaScript** (`script.js`, gestione degli eventi al clic sulle card e validazione dinamica del form). Tutto il codice è stato verificato, compreso e adattato dall'autore.
