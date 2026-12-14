@@ -37,5 +37,5 @@ format:
 
 ## 5. Credits & AI Fair Use Declaration
 
-* **External Resources:** OpenStreetMap (embedded map), photographic assets provided by S22 Combat Gym.
+* **External Resources:** OpenStreetMap (embedded map), photographic assets provided by S22 Combat Gym and unsplash.com
 * **AI Use Declaration:** In compliance with course guidelines, the generative AI assistant **Google Gemini** was used exclusively to support the development and debugging of the **JavaScript** logic (`script.js`, card click event handling and dynamic form validation).
