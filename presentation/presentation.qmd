@@ -9,6 +9,7 @@ format:
     transition: slide
     slide-number: true
     controls: true
+    smaller: true
 ---
 
 ## 1. Concept & Context
@@ -19,13 +20,9 @@ format:
 
 ## 2. Architecture & Tech Stack
 
-* **Semantic HTML5:** Accessible document structure (`header`, `nav`, `main`, `section`, `article`, `footer`) with a logical heading hierarchy optimized for local SEO.
-* **Responsive CSS3:**
-  * *Dark & Crimson* visual identity (`#090a0d`, `#161920`, `#e11d48`) aligned with the gym's official branding.
-  * Fluid layouts combining **Flexbox** (navbar, hero banner, footer) and **CSS Grid** (discipline cards, contact & map grid) with dedicated mobile media queries (`@media`).
-* **Vanilla JavaScript:**
-  * Interactive click-to-expand discipline cards displaying technical descriptions and weekly schedules.
-  * Client-side booking form validation with dynamic DOM feedback.
+* **Semantic HTML5:** Accessible structure (`header`, `nav`, `main`, `section`, `article`, `footer`) with a logical heading hierarchy for local SEO.
+* **Responsive CSS3:** *Dark & Crimson* identity (`#090a0d`, `#161920`, `#e11d48`) combining **Flexbox** (navbar, hero, footer) and **CSS Grid** (discipline cards, contact & map) with mobile `@media` queries.
+* **Vanilla JavaScript:** Click-to-expand discipline cards (`querySelectorAll`, `classList.toggle`) and client-side booking form validation (`preventDefault`) with live DOM feedback.
 
 ## 3. Digital & Local Strategy
 

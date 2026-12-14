@@ -158,17 +158,9 @@ Lorenzo Colucci
 <section id="architecture-tech-stack" class="slide level2">
 <h2>2. Architecture &amp; Tech Stack</h2>
 <ul>
-<li><strong>Semantic HTML5:</strong> Accessible document structure (<code>header</code>, <code>nav</code>, <code>main</code>, <code>section</code>, <code>article</code>, <code>footer</code>) with a logical heading hierarchy optimized for local SEO.</li>
-<li><strong>Responsive CSS3:</strong>
-<ul>
-<li><em>Dark &amp; Crimson</em> visual identity (<code>#090a0d</code>, <code>#161920</code>, <code>#e11d48</code>) aligned with the gym’s official branding.</li>
-<li>Fluid layouts combining <strong>Flexbox</strong> (navbar, hero banner, footer) and <strong>CSS Grid</strong> (discipline cards, contact &amp; map grid) with dedicated mobile media queries (<code>@media</code>).</li>
-</ul></li>
-<li><strong>Vanilla JavaScript:</strong>
-<ul>
-<li>Interactive click-to-expand discipline cards displaying technical descriptions and weekly schedules.</li>
-<li>Client-side booking form validation with dynamic DOM feedback.</li>
-</ul></li>
+<li><strong>Semantic HTML5:</strong> Accessible structure (<code>header</code>, <code>nav</code>, <code>main</code>, <code>section</code>, <code>article</code>, <code>footer</code>) with a logical heading hierarchy for local SEO.</li>
+<li><strong>Responsive CSS3:</strong> <em>Dark &amp; Crimson</em> identity (<code>#090a0d</code>, <code>#161920</code>, <code>#e11d48</code>) combining <strong>Flexbox</strong> (navbar, hero, footer) and <strong>CSS Grid</strong> (discipline cards, contact &amp; map) with mobile <code>@media</code> queries.</li>
+<li><strong>Vanilla JavaScript:</strong> Click-to-expand discipline cards (<code>querySelectorAll</code>, <code>classList.toggle</code>) and client-side booking form validation (<code>preventDefault</code>) with live DOM feedback.</li>
 </ul>
 </section>
 <section id="digital-local-strategy" class="slide level2">
@@ -230,7 +222,7 @@ Lorenzo Colucci
 'autoAnimateUnmatched': true,
 'jumpToSlide': true,
 'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"\u003ci class=\"fas fa-gear\">\u003c/i>","content":"\u003cul class=\"slide-menu-items\">\n\u003cli class=\"slide-tool-item active\" data-item=\"0\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\">\u003ckbd>f\u003c/kbd> Fullscreen\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"1\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\">\u003ckbd>s\u003c/kbd> Speaker View\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"2\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\">\u003ckbd>o\u003c/kbd> Slide Overview\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"3\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\">\u003ckbd>e\u003c/kbd> PDF Export Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"4\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\">\u003ckbd>r\u003c/kbd> Scroll View Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"5\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\">\u003ckbd>?\u003c/kbd> Keyboard Help\u003c/a>\u003c/li>\n\u003c/ul>"}],"openButton":true,"openButtonLabel":"Slide menu"},
-'smaller': false,
+'smaller': true,
  
         // Display controls in the bottom right corner
         controls: true,
